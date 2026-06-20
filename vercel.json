@@ -1,0 +1,3 @@
+{
+  "rewrites": [{"source": "/code-interpreter", "destination": "/api/code-interpreter"}]
+}
